@@ -4,9 +4,6 @@
  * Data: 8/12/2026
  * Descrizione: Piccoli elementi grafici riusati da tutte le schede.
  *
- * Nota sull'interfaccia: raylib ridisegna tutta la finestra a ogni frame,
- * quindi un pulsante non e' un oggetto che "esiste": e' una funzione che
- * lo disegna e, nello stesso momento, controlla se e' stato cliccato.
 */
 
 #ifndef WIDGETS_H

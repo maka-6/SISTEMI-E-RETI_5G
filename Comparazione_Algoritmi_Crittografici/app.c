@@ -20,16 +20,7 @@
 #define TIMING_REPS 100
 
 // Testo usato se text.txt manca o contiene meno di 2 lettere.
-static const char DEFAULT_TEXT[] =
-    "Nel mezzo di una sera di dicembre gli studenti della quinta stavano "
-    "ancora in laboratorio a provare i loro programmi. Il professore aveva "
-    "chiesto di confrontare due cifrari antichi e di capire quale dei due "
-    "nasconde meglio il messaggio originale. Con il cifrario di Cesare ogni "
-    "lettera viene sempre sostituita con la stessa, quindi basta contare "
-    "quante volte compare ogni simbolo per indovinare la chiave. Con il "
-    "cifrario di Vigenere invece la stessa lettera puo diventare ogni volta "
-    "una lettera diversa e le frequenze si appiattiscono.";
-
+static const char DEFAULT_TEXT[] = "Ciao Mondo.";
 
 // ---------- 1) Preparazione del testo ----------
 

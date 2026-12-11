@@ -1,0 +1,15 @@
+TESTO IN CHIARO (15 lettere)
+Indice di coincidenza: 0.0857
+CIAOMONDOCOMEVA
+
+CIFRARIO DI CESARE (k = 7)
+Tempo medio di cifratura: 0.08 us
+Indice di coincidenza: 0.0857
+Verifica decifratura: SI (si riottiene il testo in chiaro)
+JPHVTVUKVJVTLCH
+
+CIFRARIO DI VIGENERE (chiave = LIMONE)
+Tempo medio di cifratura: 0.05 us
+Indice di coincidenza: 0.0381
+Verifica decifratura: SI (si riottiene il testo in chiaro)
+NQMCZSYLAQBQPDM
